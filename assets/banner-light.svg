@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="glowIndigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 60) rotate(25) scale(520 260)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 250) rotate(-15) scale(480 240)">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="accentDiag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#CBD5E1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.3"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#475569" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- Base -->
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+
+    <!-- Decorative Right Abstract Code/Node Motif -->
+    <g transform="translate(810, 56)">
+      <rect x="0" y="0" width="330" height="208" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#CBD5E1" stroke-width="1.2"/>
+      <!-- Window dots -->
+      <circle cx="22" cy="20" r="4.5" fill="#CBD5E1"/>
+      <circle cx="38" cy="20" r="4.5" fill="#CBD5E1"/>
+      <circle cx="54" cy="20" r="4.5" fill="#CBD5E1"/>
+      <text x="292" y="24" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">profile.ts</text>
+      <line x1="0" y1="38" x2="330" y2="38" stroke="#E2E8F0" stroke-width="1"/>
+      <!-- Code lines -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+        <text x="24" y="68"><tspan fill="#4F46E5">const</tspan><tspan fill="#0F172A"> zentry </tspan><tspan fill="#64748B">=</tspan><tspan fill="#475569"> {</tspan></text>
+        <text x="42" y="94"><tspan fill="#0891B2">role</tspan><tspan fill="#64748B">: </tspan><tspan fill="#0E7490">"Indie Builder"</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="42" y="120"><tspan fill="#0891B2">stack</tspan><tspan fill="#64748B">: [</tspan><tspan fill="#4338CA">"TS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#4338CA">"JS"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#4338CA">"Python"</tspan><tspan fill="#64748B">],</tspan></text>
+        <text x="42" y="146"><tspan fill="#0891B2">focus</tspan><tspan fill="#64748B">: </tspan><tspan fill="#0E7490">"Apps, Ext &amp; Bots"</tspan><tspan fill="#64748B">,</tspan></text>
+        <text x="42" y="172"><tspan fill="#0891B2">status</tspan><tspan fill="#64748B">: </tspan><tspan fill="#4F46E5">"Shipping"</tspan></text>
+        <text x="24" y="194" fill="#475569">};</text>
+      </g>
+    </g>
+
+    <!-- Geometric Z Emblem -->
+    <g transform="translate(68, 66)">
+      <rect width="58" height="58" rx="15" fill="#FFFFFF" stroke="url(#accentDiag)" stroke-width="2"/>
+      <path d="M17 19 H41 L17 39 H41" stroke="url(#accentDiag)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(144, 78)">
+      <rect width="232" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4" fill="#0891B2">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="32" y="20.5" fill="#334155" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.2">Open to building &amp; collaborating</text>
+    </g>
+
+    <!-- Name -->
+    <text x="68" y="198" fill="#0F172A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="-1.6">Zentry<tspan fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="22" font-weight="500" letter-spacing="0" dx="16">@ZentryQB</tspan></text>
+
+    <!-- Accent Bar -->
+    <rect x="68" y="216" width="84" height="3.5" rx="1.75" fill="url(#accent)"/>
+
+    <!-- Subtitle -->
+    <text x="68" y="254" fill="#475569" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.2">Building web apps, browser extensions &amp; automation tools.</text>
+
+    <!-- Bottom thin glow line -->
+    <rect x="0" y="317" width="1200" height="3" fill="url(#accent)" opacity="0.9"/>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="19.25" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
